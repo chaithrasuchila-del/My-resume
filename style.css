@@ -1,0 +1,255 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f2fa;
+    color: #292238;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: #211b2d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #e5bd88;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e5bd88;
+}
+
+/* Home page */
+
+.hero {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1.5;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.hero-content h1 span {
+    color: #513b75;
+}
+
+.hero-content h2 {
+    color: #777;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+.tagline {
+    color: #9a7444;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    background: #513b75;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 7px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #34234f;
+}
+
+.outline {
+    background: white;
+    color: #513b75;
+    border: 1px solid #513b75;
+}
+
+.profile {
+    flex: 1;
+    background: #eee9f6;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    background: #513b75;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+/* Resume and biodata */
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #513b75;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.card h2 {
+    color: #513b75;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #513b75;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.card ul {
+    padding-left: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #eee9f6;
+    color: #513b75;
+}
+
+.signature {
+    text-align: right;
+    margin-top: 25px;
+}
+
+button {
+    background: #513b75;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #34234f;
+}
+
+.biodata {
+    text-align: center;
+}
+
+.biodata table {
+    text-align: left;
+}
+
+/* Footer */
+
+footer {
+    background: #211b2d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        margin: 25px auto;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
+
+@media print {
+    header, footer, button {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .card {
+        box-shadow: none;
+    }
+}
